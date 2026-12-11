@@ -1,0 +1,219 @@
+1
+00:00:00,100 --> 00:00:01,870
+Imagina esto.
+
+2
+00:00:01,820 --> 00:00:03,512
+Es de madrugada.
+
+3
+00:00:03,512 --> 00:00:06,003
+Estás solo frente a una pantalla.
+
+4
+00:00:06,003 --> 00:00:13,146
+De pronto suena una alarma roja y el sistema te muestra algo imposible de ignorar: misiles nucleares vienen en camino.
+
+5
+00:00:13,146 --> 00:00:15,754
+Tienes unos minutos para decidir.
+
+6
+00:00:15,754 --> 00:00:20,476
+Si reportas un ataque real, puedes desatar una respuesta devastadora.
+
+7
+00:00:20,476 --> 00:00:25,340
+Si te equivocas y no era un ataque... también puedes fallarle a tu país.
+
+8
+00:00:25,340 --> 00:00:26,867
+Qué harías?
+
+9
+00:00:26,867 --> 00:00:29,041
+Esto no es una película.
+
+10
+00:00:29,041 --> 00:00:33,153
+Pasó el veintiséis de septiembre de mil novecientos ochenta y tres.
+
+11
+00:00:33,153 --> 00:00:39,039
+En plena Guerra Fría, la desconfianza entre la Unión Soviética y Estados Unidos era enorme.
+
+12
+00:00:39,039 --> 00:00:42,011
+Cualquier error podía escalar en minutos.
+
+13
+00:00:42,011 --> 00:00:50,340
+En un búnker secreto cerca de Moscú, llamado Serpukhov-15, un oficial de turno vigilaba el sistema soviético de alerta temprana.
+
+14
+00:00:50,340 --> 00:00:52,890
+Su nombre era Stanislav Petrov.
+
+15
+00:00:52,890 --> 00:01:00,185
+Su trabajo era observar las señales del sistema Oko, unos satélites diseñados para detectar lanzamientos de misiles.
+
+16
+00:01:00,185 --> 00:01:05,812
+Esa noche, el sistema hizo exactamente lo que se suponía que debía hacer: avisar.
+
+17
+00:01:05,812 --> 00:01:07,927
+El problema era otro.
+
+18
+00:01:07,927 --> 00:01:09,960
+El aviso era real?
+
+19
+00:01:09,960 --> 00:01:13,742
+La computadora marcó un lanzamiento desde Estados Unidos.
+
+20
+00:01:13,742 --> 00:01:15,152
+Un misil.
+
+21
+00:01:15,152 --> 00:01:17,948
+Petrov tenía que informar de inmediato.
+
+22
+00:01:17,948 --> 00:01:20,145
+Ese era el procedimiento.
+
+23
+00:01:20,145 --> 00:01:22,154
+Pero algo no encajaba.
+
+24
+00:01:22,154 --> 00:01:25,162
+Un minuto después, apareció otro.
+
+25
+00:01:25,162 --> 00:01:26,736
+Luego otro.
+
+26
+00:01:26,736 --> 00:01:28,122
+Y otro.
+
+27
+00:01:28,122 --> 00:01:30,166
+Hasta cinco misiles.
+
+28
+00:01:30,166 --> 00:01:31,529
+Cinco.
+
+29
+00:01:31,529 --> 00:01:33,209
+Suena a mucho.
+
+30
+00:01:33,209 --> 00:01:35,653
+Pero Petrov pensó lo contrario.
+
+31
+00:01:35,653 --> 00:01:41,480
+Si Estados Unidos iba a iniciar un ataque nuclear real, ¿por qué enviar solo cinco misiles?
+
+32
+00:01:41,480 --> 00:01:46,203
+Lo lógico, en ese escenario, sería un ataque mucho más grande.
+
+33
+00:01:46,203 --> 00:01:49,821
+Además, el sistema era relativamente nuevo.
+
+34
+00:01:49,821 --> 00:01:53,063
+Y no había confirmación de los radares en tierra.
+
+35
+00:01:53,063 --> 00:01:57,598
+Tenía presión, tenía datos incompletos y tenía el reloj encima.
+
+36
+00:01:57,598 --> 00:02:00,148
+Y aun así tomó una decisión.
+
+37
+00:02:00,148 --> 00:02:03,085
+Petrov reportó que era una falsa alarma.
+
+38
+00:02:03,085 --> 00:02:06,621
+No una certeza: un juicio en medio del caos.
+
+39
+00:02:06,621 --> 00:02:08,876
+Imagina el peso de eso.
+
+40
+00:02:08,876 --> 00:02:13,399
+Si se equivocaba, su país podía quedar sin tiempo de responder.
+
+41
+00:02:13,399 --> 00:02:17,805
+Si acertaba, evitaba un desastre que nadie podría controlar.
+
+42
+00:02:17,805 --> 00:02:19,826
+Pasaron los minutos.
+
+43
+00:02:19,826 --> 00:02:21,882
+No cayó ningún misil.
+
+44
+00:02:21,882 --> 00:02:23,961
+La alerta era falsa.
+
+45
+00:02:23,961 --> 00:02:33,348
+Con el tiempo, la explicación más aceptada fue técnica: el satélite confundió el reflejo de la luz del sol en nubes altas con el calor de un lanzamiento real.
+
+46
+00:02:33,348 --> 00:02:35,345
+Una alineación rara.
+
+47
+00:02:35,345 --> 00:02:37,213
+Un error de máquina.
+
+48
+00:02:37,213 --> 00:02:40,667
+Y un humano que dudó cuando dudar parecía imposible.
+
+49
+00:02:40,667 --> 00:02:44,814
+Stanislav Petrov no fue recibido como héroe al día siguiente.
+
+50
+00:02:44,814 --> 00:02:48,033
+Su historia se conoció muchos años después.
+
+51
+00:02:48,033 --> 00:02:55,516
+Y conviene contarla con cuidado: no se trata de una película donde una sola persona aprieta o no aprieta un botón mágico.
+
+52
+00:02:55,516 --> 00:02:58,688
+La realidad fue más incómoda y más humana.
+
+53
+00:02:58,688 --> 00:03:03,646
+En un sistema diseñado para obedecer la alarma, alguien se detuvo a pensar.
+
+54
+00:03:03,646 --> 00:03:07,969
+A veces, la decisión más valiente no es hacer algo rápido.
+
+55
+00:03:07,969 --> 00:03:09,990
+Es atreverse a dudar.

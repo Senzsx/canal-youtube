@@ -1,0 +1,13 @@
+# Generados / temporales
+videos/video-01/tmp_anim/
+videos/video-01/ffmpeg.log
+videos/video-01/make_concat.py
+videos/video-01/frames/test.mp4
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
